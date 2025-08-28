@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GapFiller - Optimiza tus reservas y llena tus horarios</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .hero-bg { background-image: url('https://www.freepik.es/foto-gratis/hombre-guapo-barberia-afeitado-barba_12804103.htm#fromView=search&page=1&position=8&uuid=abb4c4be-a054-4ad5-8e78-b8430280e3a8&query=barber'); background-size: cover; background-position: center; }
+        .section-bg { background-color: #f9fafb; }
+        .highlight { color: #4f46e5; }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+<!-- Hero Section -->
+<section class="hero-bg h-screen flex flex-col justify-center items-center text-center text-white relative">
+    <div class="bg-black bg-opacity-50 p-8 rounded-lg">
+        <h1 class="text-5xl md:text-6xl font-bold mb-4">¡Llena cada horario y reduce los no-shows con <span class="highlight">GapFiller</span>!</h1>
+        <p class="text-xl md:text-2xl mb-6">La solución inteligente para barberías y discotecas que transforma huecos vacíos en clientes satisfechos.</p>
+        <a href="#contact" class="bg-purple-600 hover:bg-purple-700 text-white px-6 py-3 rounded-full font-semibold transition">Contáctanos</a>
+    </div>
+</section>
+
+<!-- Cómo Funciona -->
+<section class="section-bg py-16 px-4 md:px-24">
+    <h2 class="text-3xl font-bold text-center mb-12">Cómo Funciona</h2>
+    <div class="grid md:grid-cols-3 gap-12">
+        <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-2xl transition">
+            <img src="https://www.freepik.es/foto-gratis/cliente-corta-cabello-barberia_7377188.htm#fromView=search&page=1&position=25&uuid=abb4c4be-a054-4ad5-8e78-b8430280e3a8&query=barber" alt="Reserva barbería" class="rounded mb-4">
+            <h3 class="text-xl font-semibold mb-2">Detecta huecos automáticamente</h3>
+            <p>Cuando un cliente no se presenta, GapFiller identifica el horario disponible y lo prepara para nuevas reservas instantáneas.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-2xl transition">
+            <img src="https://www.freepik.es/foto-gratis/hombre-recorta-pelo-tijeras_10521187.htm#fromView=search&page=1&position=32&uuid=abb4c4be-a054-4ad5-8e78-b8430280e3a8&query=barber" alt="Notificaciones instantáneas" class="rounded mb-4">
+            <h3 class="text-xl font-semibold mb-2">Notificaciones instantáneas</h3>
+            <p>Envía alertas por WhatsApp, SMS o app a clientes cercanos, asegurando que los espacios libres se llenen rápidamente.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-2xl transition">
+            <img src="https://www.freepik.es/foto-gratis/hombre-guapo-barberia-afeitado-barba_12804103.htm#fromView=search&page=1&position=8&uuid=abb4c4be-a054-4ad5-8e78-b8430280e3a8&query=barber" alt="Confirmación en tiempo real" class="rounded mb-4">
+            <h3 class="text-xl font-semibold mb-2">Confirmación en tiempo real</h3>
+            <p>Los clientes confirman su reserva en segundos y el negocio recibe la actualización automática de su agenda.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Beneficios -->
+<section class="py-16 px-4 md:px-24">
+    <h2 class="text-3xl font-bold text-center mb-12">Beneficios de GapFiller</h2>
+    <div class="grid md:grid-cols-2 gap-12">
+        <div class="p-6">
+            <ul class="list-disc list-inside space-y-2">
+                <li>Incrementa tus ingresos al aprovechar cada hora disponible.</li>
+                <li>Reduce cancelaciones y no-shows.</li>
+                <li>Fideliza clientes con incentivos y reservas instantáneas.</li>
+                <li>Optimiza la gestión de varias sucursales o eventos.</li>
+                <li>Fácil de usar, sin necesidad de instalar aplicaciones complejas.</li>
+            </ul>
+        </div>
+        <div class="p-6">
+            <img src="https://www.freepik.es/foto-gratis/cliente-corta-cabello-barberia_7377188.htm#fromView=search&page=1&position=25&uuid=abb4c4be-a054-4ad5-8e78-b8430280e3a8&query=barber" alt="Beneficios GapFiller" class="rounded shadow-lg">
+        </div>
+    </div>
+</section>
+
+<!-- Sección Extra: Casos de Uso -->
+<section class="section-bg py-16 px-4 md:px-24">
+    <h2 class="text-3xl font-bold text-center mb-12">Casos de Uso</h2>
+    <div class="grid md:grid-cols-2 gap-12">
+        <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-2xl transition">
+            <h3 class="text-xl font-semibold mb-2">Barberías</h3>
+            <p>GapFiller ayuda a barberías a maximizar sus citas, recordando a los clientes los turnos disponibles y ofreciendo promociones para espacios libres de última hora.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-2xl transition">
+            <h3 class="text-xl font-semibold mb-2">Discotecas</h3>
+            <p>Permite a las discotecas llenar sus listas de invitados antes de X hora, enviando notificaciones y confirmaciones instantáneas para asegurar afluencia y ventas.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contacto -->
+<section id="contact" class="py-16 px-4 md:px-24 bg-purple-600 text-white">
+    <h2 class="text-3xl font-bold text-center mb-8">Contáctanos</h2>
+    <form action="mailto:nicolaslopezsolanes@gmail.com" method="POST" class="max-w-2xl mx-auto bg-white p-8 rounded-lg shadow-lg text-gray-800">
+        <div class="mb-4">
+            <label for="name" class="block mb-2 font-semibold">Nombre</label>
+            <input type="text" id="name" name="name" placeholder="Tu nombre" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600">
+        </div>
+        <div class="mb-4">
+            <label for="email" class="block mb-2 font-semibold">Email</label>
+            <input type="email" id="email" name="email" placeholder="Tu email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600">
+        </div>
+        <div class="mb-4">
+            <label for="message" class="block mb-2 font-semibold">Mensaje</label>
+            <textarea id="message" name="message" rows="5" placeholder="Escribe tu mensaje" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600"></textarea>
+        </div>
+        <button type="submit" class="bg-purple-600 hover:bg-purple-700 text-white px-6 py-3 rounded-full font-semibold transition w-full">Enviar Mensaje</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer class="py-6 text-center bg-gray-100">
+    <p>© 2025 GapFiller. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
